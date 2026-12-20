@@ -1,8 +1,8 @@
 # IMPLICACOES_LGPD_MINERACAO_CES
 
-# Projeto: Implicações da LGPD na Mineração de Dados Abertos Educacionais
+# Trabalho de Conclusão de Curso: Implicações da LGPD na Mineração de Dados Abertos da Educação Superior
 
-Este repositório reúne os códigos e scripts do trabalho de pesquisa **“Implicações da Lei Geral de Proteção de Dados Pessoais na Mineração de Dados Abertos Educacionais”**.  
+Este repositório reúne os códigos e scripts do trabalho de pesquisa **“Implicações da LGPD na Mineração de Dados Abertos da Educação Superior”**.  
 O projeto investiga desafios e soluções para o uso de dados abertos educacionais em conformidade com a LGPD, incluindo análises e resultados obtidos.
 
 ---
